@@ -19,6 +19,40 @@ body {
   text-align: center;
   animation: fadeIn 1s ease-in-out;
 }
+.signature {
+  position: fixed;
+  bottom: 15px;
+  right: 20px;
+  font-size: 16px;
+  font-family: "Poppins", sans-serif;
+  color: #000000; /* Pure black */
+  opacity: 0.85;
+  letter-spacing: 1px;
+  background-color: rgba(255, 255, 255, 0.3);
+  padding: 6px 12px;
+  border-radius: 10px;
+  backdrop-filter: blur(5px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 2s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 0.85;
+    transform: translateY(0);
+  }
+}
+
+/* Optional hover effect */
+.signature:hover {
+  opacity: 1;
+  transform: scale(1.03);
+  transition: 0.3s ease;
+}
 
 /* Input box */
 textarea {
